@@ -1,0 +1,275 @@
+/*-----Fonts-----*/
+.sedgwick-ave-regular {
+  font-family: "Sedgwick Ave", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.karla-<uniquifier> {
+  font-family: "Karla", serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+
+
+/*-----Reset structure-----*/
+* {
+	padding: 0;
+	margin: 0;
+	box-sizing: border-box;
+	list-style: none;
+}
+
+/*----- Navigation Section -----*/
+.main_navigation{
+  width: 100%;
+  height: 1000px;
+  background-image: url('Images/main_homepage.jpg');
+  background: linear-gradient(rgba(0, 0, 0, 0), rgba(0, 0, 0, 1)), 
+                        url('Images/main_homepage.jpg') no-repeat center/cover;
+  position: relative;
+  padding: 0 5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.main_navigation nav {
+  width: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  padding: 2rem 5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.main_navigation nav .logo_navigation img{
+  width: 100px;
+  text-align: left;
+}
+
+.main_navigation nav ul{
+  display: flex;
+  gap: 3rem;
+  list-style: none;
+}
+
+.main_navigation nav ul li a{
+  text-decoration: none;
+  color: black;
+  font-size: 1.2rem;
+  font-weight: 500;
+  transition: .3s ease-in-out; 
+  padding: 10px;
+}
+
+.main_navigation a {
+  font-family: Sedgwick Ave;
+}
+
+.main_navigation nav ul li a:hover {
+  background: #f12020;
+  color: white;
+  border-radius: 5px;
+  border-color: whitesmoke;
+}
+
+.content_navigation {
+  text-align: center;
+  color:whitesmoke;
+  display: inline-block;
+  padding: 20px;
+  transition: .3s ease-in-out; 
+}
+
+.content_navigation:hover {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(15px);
+  border-radius: 20px;
+}
+
+.content_navigation h1{
+  font-family: "Sedgwick Ave", cursive;
+  font-size: 7rem;
+  text-decoration: underline;
+  text-decoration-color: #f12020;
+  text-underline-offset: 15px;
+  text-decoration-thickness: 5px;
+}
+
+.content_navigation h1 span{
+  font-size: 5rem;
+}
+
+.content_navigation p{
+  font-family: Karla, cursive;
+  font-size: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+/*----- Footer Section -----*/
+.main_content span {
+  color: white;
+}
+
+.main_content p {
+  color: white;
+  font-family: Karla;
+}
+
+.main_content div {
+  color: white;
+  font-family: Karla;
+}
+
+.main_content h2 {
+  color: white;
+  font-family: Sedgwick Ave;
+}
+
+footer {
+  bottom: 0px;
+  width: 100%;
+  background: black;
+}
+
+.main_content {
+  display: flex;
+}
+
+.main_content .box{
+  flex-basis: 50%;
+  padding: 10px 20px;
+}
+
+.left .content p{
+  text-align: justify;
+}
+
+.left .content .social{
+  margin: 20px 0 0 0;
+}
+
+.left .content .social a{
+  padding: 0 2px;
+}
+
+.left .content .social a span{
+  height: 40px;
+  width: 40px;
+  background: #1a1a1a;
+  line-height: 40px;
+  text-align: center;
+  font-size: 18px;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+
+.left .content .social a span:hover{
+  background: #f12020;
+}
+
+.center .content .fa-solid{
+  font-size: 1.4375rem;
+  background: #1a1a1a;
+  height: 45px;
+  width: 45px;
+  line-height: 45px;
+  text-align: center;
+  border-radius: 50%;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.center .content .fa-solid:hover{
+  background: #f12020;
+}
+
+.center .content .text{
+  font-size: 1.0625rem;
+  font-weight: 500;
+  padding-left: 10px;
+}
+
+.center .content .phone{
+  margin: 15px 0;
+}
+
+.center .content .fa-solid {
+  font-size: 1rem;
+  background: #1a1a1a;
+  height: 40px;
+  width: 40px;
+  line-height: 40px;
+  text-align: center;
+  border-radius: 50%;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.center .content .fa-solid:hover {
+  background: #f12020;
+}
+
+.right form .text{
+  font-size: 1.0625rem;
+  margin-bottom: 2px;
+  color: white;
+}
+
+.right form #lastName{
+  margin: 10px 0;
+}
+
+.right form input, .right form textarea{
+  width: 100%;
+  font-size: 1.0625rem;
+  background: #151515;
+  padding-left: 10px;
+  border: 1px solid #222222;
+}
+
+.right form input:focus,
+.right form textarea:focus{
+  outline-color: #3498db;
+}
+
+.right form input{
+  height: 35px;
+  color: white;
+  border-radius: 5px;
+}
+
+.right form .btn{
+  margin-top: 10px;
+}
+
+.right form .btn button{
+  height: 40px;
+  width: 100%;
+  border: none;
+  outline: none;
+  background: #f12020;
+  font-size: 1.0625rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: .3s;
+  color: white;
+  border-radius: 5px;
+}
+
+.right form .btn button:hover{
+  background: whitesmoke;
+  color: black;
+}
+
+.box h2{
+  text-decoration: underline;
+  text-decoration-color: #f12020;
+  text-underline-offset: 7.5px;
+  margin-bottom: 10px;
+}
